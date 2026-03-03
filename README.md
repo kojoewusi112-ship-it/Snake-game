@@ -1,2 +1,2 @@
-# Snake-game
-My C++ Snake game
+# Student planner with focus timer
+My C++ Student learning aid
